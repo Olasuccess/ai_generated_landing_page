@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Streamline Your Workflow</title>
+    <link rel="stylesheet" href="index_landing.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">Aura<span>.</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#pricing" class="btn btn-secondary">Get Started</a>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <div class="hero-content">
+            <h1>Build your next big idea <span class="gradient-text">10x faster</span></h1>
+            <p>Aura unifies your team's tasks, docs, and goals into one beautifully design workspace. Stop switching tabs; start delivering results.</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+                <a href="#features" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image-placeholder">
+            <div class="mock-ui">
+                <div class="mock-header"></div>
+                <div class="mock-sidebar"></div>
+                <div class="mock-main"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Everything you need to scale</h2>
+                <p>Powerful tools designed to feel lightweight.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>Optimized engines ensure real-time collaboration with zero latency.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Bank-Grade Security</h3>
+                    <p>End-to-end encryption keeps your sensitive corporate data safe.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Track team velocity and project health with built-in data dashboards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section container">
+        <div class="section-header">
+            <h2>Simple, transparent pricing</h2>
+            <p>Choose the plan that fits your current scale.</p>
+            
+            <div class="toggle-container">
+                <span>Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span>Annual <span class="badge">Save 20%</span></span>
+            </div>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Starter</h3>
+                <div class="price"><span class="currency">$</span><span id="starter-price">12</span><span class="period">/mo</span></div>
+                <p>Perfect for solo founders and freelancers.</p>
+                <ul class="price-features">
+                    <li>Up to 3 projects</li>
+                    <li>Basic analytics</li>
+                    <li>24/7 Support</li>
+                </ul>
+                <button class="btn btn-outline">Choose Starter</button>
+            </div>
+            <div class="price-card featured">
+                <div class="popular-tag">Most Popular</div>
+                <h3>Pro</h3>
+                <div class="price"><span class="currency">$</span><span id="pro-price">29</span><span class="period">/mo</span></div>
+                <p>Built for rapidly growing small teams.</p>
+                <ul class="price-features">
+                    <li>Unlimited projects</li>
+                    <li>Advanced analytics</li>
+                    <li>Priority support</li>
+                    <li>Custom integrations</li>
+                </ul>
+                <button class="btn btn-primary">Choose Pro</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container max-width-sm">
+            <div class="section-header">
+                <h2>Let's talk</h2>
+                <p>Have questions? Drop us a line and we'll get right back to you.</p>
+            </div>
+            <form id="contact-form" class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Tell us about your team's needs..." required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Aura Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="index_landing.js"></script>
+</body>
+</html>
